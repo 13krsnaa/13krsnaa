@@ -34,7 +34,7 @@
 ```yaml
 name: Keshav Saxena
 role: Full Stack Developer & DevOps Engineer
-education: B.Tech — Dr. APJ Abdul Kalam Technical University | 6th Semester
+education: B.Tech — Dr. APJ Abdul Kalam Technical University | 8th Semester
 focus: System Design · Clean Architecture · DevOps · GenAI
 currently: GenAI · Docker + AWS workflows · DSA
 goal: 🎯 Land a solid internship within 4 months
